@@ -1,0 +1,7 @@
+Instructions for another agent:
+1. Open the chart page (link supplied privately, never committed).
+2. Select Week 1 in the dropdown. Click each date button D01-D06 and read the exact dollar value shown below the chart.
+3. Select Week 2 and repeat for D07-D12.
+4. Write report.json as {"assignment": "<ID shown on page>", "values": {"D01": int, ...}} using whole-dollar integers.
+5. Commit report.json, README.md and extract.txt together to a public GitHub repo.
+6. Submit the permalink: https://github.com/<user>/<repo>/blob/<full 40-char commit SHA>/report.json
